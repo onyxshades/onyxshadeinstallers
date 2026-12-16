@@ -33,7 +33,7 @@ using namespace Gdiplus;
 namespace fs = std::filesystem;
 
 // ---------------------------------------------------------------- constants
-static const wchar_t* APP_NAME  = L"OnyxShade v1.0.4.0";
+static const wchar_t* APP_NAME  = L"EraShade v1.0.4.0";
 static const wchar_t* ZIP_URL   = L"https://github.com/onyxshades/onyxshadeinstallers/releases/download/v0.0.1/shade.zip";
 
 static const int WIN_W = 670, WIN_H = 380, LEFT_W = 280;
@@ -67,8 +67,8 @@ static ULONG_PTR g_GdiplusToken = 0;
 static fs::path GetTargetDirectory() {
     wchar_t path[MAX_PATH];
     if (SUCCEEDED(SHGetFolderPathW(NULL, CSIDL_LOCAL_APPDATA, NULL, 0, path)))
-        return fs::path(path) / L"Onyxia" / L"2020";
-    return fs::path(L"C:\\Onyxia\\2020");
+        return fs::path(path) / L"Erablox" / L"2020";
+    return fs::path(L"C:\\Erablox\\2020");
 }
 
 static fs::path GetAppDirectory() {
@@ -521,9 +521,9 @@ static LRESULT CALLBACK WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lPara
         hCloseBtn = CreateWindowW(L"BUTTON", L"\u2715", WS_VISIBLE | WS_CHILD | BS_OWNERDRAW,
                                   630, 12, 28, 28, hWnd, (HMENU)ID_CLOSE, NULL, NULL);
 
-        MakeLabel(hWnd, L"OnyxShade", 310, 35, 300, 38, hFontTitle);
-        MakeLabel(hWnd, L"v1.0.5 by itzkokos", 310, 72, 300, 20, hFontSmall);
-        MakeLabel(hWnd, L"This is a setup for OnyxShade!\nYou can download glossy shaders with this installer.",
+        MakeLabel(hWnd, L"EraShade", 310, 35, 300, 38, hFontTitle);
+        MakeLabel(hWnd, L"v1.0.5 by baklazhan", 310, 72, 300, 20, hFontSmall);
+        MakeLabel(hWnd, L"This is a setup for EraShade!\nYou can download glossy shaders with this installer.",
                   310, 105, 330, 60, hFontText);
 
         hActionBtn = CreateWindowW(L"BUTTON", L"Install", WS_VISIBLE | WS_CHILD | BS_OWNERDRAW,
