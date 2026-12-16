@@ -67,8 +67,8 @@ static ULONG_PTR g_GdiplusToken = 0;
 static fs::path GetTargetDirectory() {
     wchar_t path[MAX_PATH];
     if (SUCCEEDED(SHGetFolderPathW(NULL, CSIDL_LOCAL_APPDATA, NULL, 0, path)))
-        return fs::path(path) / L"Erablox" / L"2020";
-    return fs::path(L"C:\\Erablox\\2020");
+        return fs::path(path) / L"Erablox" / L"2020L";
+    return fs::path(L"C:\\Erablox\\2020L");
 }
 
 static fs::path GetAppDirectory() {
